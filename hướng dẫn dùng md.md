@@ -1,0 +1,9 @@
+- # Tiêu đề 1, ## Tiêu đề 2, ### Tiêu đề 3 — heading
+- **bold** → bold, *italic* → italic
+- - item hoặc * item — danh sách
+-  `code`  — inline code,  `` ` — code block
+- [link](url) — hyperlink
+- ![alt](image.png) — chèn ảnh
+- > blockquote — trích dẫn
+- --- — đường kẻ ngang
+- - [x] task — checkbox
